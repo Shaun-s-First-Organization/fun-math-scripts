@@ -19,6 +19,7 @@ This project includes demos/code for the following:
 1. Prime Number Checker
 1. Square Root Calculator (using Newton's method)
 1. A Sierpinski Simulator
+1. Euclidean GCD Algorithm
 
 ### Using Codespaces
 

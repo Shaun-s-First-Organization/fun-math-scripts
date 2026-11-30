@@ -13,9 +13,9 @@ function fib(n) {
   return b;
 }
 
-const maxValue = 50;
+const maxValue = 20;
 
-for (i = 2; i <= maxValue; i++) {
+for (let i = 2; i <= maxValue; i++) {
     console.log('(' + i + ') ----------------------')
     console.log(chalk.green(fib(i)));
 }
